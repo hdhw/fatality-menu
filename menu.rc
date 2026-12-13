@@ -1,0 +1,5 @@
+101 ICON "assets/menu.ico"
+201 RCDATA "assets/Metropolis-Medium.ttf"
+202 RCDATA "assets/Metropolis-SemiBold.ttf"
+203 RCDATA "assets/Metropolis-Bold.ttf"
+204 RCDATA "assets/Metropolis-ExtraBold.ttf"

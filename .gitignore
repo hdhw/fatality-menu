@@ -1,0 +1,13 @@
+/build/
+profiles/
+/.vs/
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.log
+*.user
+*.zip
+imgui.ini
+Thumbs.db
